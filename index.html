@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbería MyC | Calendario</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 25px;
+      background: #090909;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      color: #d4af37;
+      font-size: 32px;
+      margin-bottom: 8px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      color: #aaa;
+      margin: 0;
+    }
+
+    .contenedor {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      max-width: 1600px;
+      margin: auto;
+    }
+
+    .barbero {
+      background: #151515;
+      border: 1px solid #a98728;
+      border-radius: 12px;
+      padding: 16px;
+      min-width: 0;
+    }
+
+    .barbero h2 {
+      color: #d4af37;
+      text-align: center;
+      margin: 0 0 15px;
+      font-size: 23px;
+    }
+
+    .servicio {
+      border-top: 1px solid #4a3b18;
+      padding-top: 12px;
+      margin-top: 12px;
+    }
+
+    .servicio h3 {
+      color: #f0d77a;
+      font-size: 16px;
+      margin: 0 0 10px;
+      text-align: center;
+    }
+
+    .calendario {
+      background: white;
+      border-radius: 7px;
+      overflow: hidden;
+      min-height: 430px;
+    }
+
+    .tidycal-embed {
+      width: 100%;
+      min-height: 430px;
+    }
+
+    @media (max-width: 1000px) {
+      .contenedor {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 12px;
+      }
+
+      .contenedor {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>BARBERÍA MyC</h1>
+    <p>Panel de disponibilidad de barberos</p>
+  </header>
+
+  <main class="contenedor">
+
+    <!-- MILTON -->
+    <section class="barbero">
+      <h2>💈 Milton</h2>
+
+      <div class="servicio">
+        <h3>✂️ Corte</h3>
+        <div class="calendario">
+          <div class="tidycal-embed"
+               data-path="barberiamyc21/30-minute-meeting"></div>
+        </div>
+      </div>
+
+      <div class="servicio">
+        <h3>🪒 Barba y corte</h3>
+        <div class="calendario">
+          <div class="tidycal-embed"
+               data-path="barberiamyc21/30-minute-meeting"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARLOS -->
+    <section class="barbero">
+      <h2>💈 Carlos</h2>
+
+      <div class="servicio">
+        <h3>✂️ Corte</h3>
+        <div class="calendario">
+          <div class="tidycal-embed"
+               data-path="barberiamyc47/60-minute-meeting"></div>
+        </div>
+      </div>
+
+      <div class="servicio">
+        <h3>🪒 Barba y corte</h3>
+        <div class="calendario">
+          <div class="tidycal-embed"
+               data-path="barberiamyc47/30-minute-meeting"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GABY -->
+    <section class="barbero">
+      <h2>💈 Gaby</h2>
+
+      <div class="servicio">
+        <h3>✂️ Corte</h3>
+        <div class="calendario">
+          <div class="tidycal-embed"
+               data-path="isabella2123qwe/30-minute-meeting"></div>
+        </div>
+      </div>
+
+      <div class="servicio">
+        <h3>🪒 Barba y corte</h3>
+        <div class="calendario">
+          <div class="tidycal-embed"
+               data-path="isabella2123qwe/60-minute-meeting"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALEX -->
+    <section class="barbero">
+      <h2>💈 Alex</h2>
+
+      <div class="servicio">
+        <h3>✂️ Corte</h3>
+        <div class="calendario">
+          <div class="tidycal-embed"
+               data-path="barberiamyc1/15-minute-meeting"></div>
+        </div>
+      </div>
+
+      <div class="servicio">
+        <h3>🪒 Barba y corte</h3>
+        <div class="calendario">
+          <div class="tidycal-embed"
+               data-path="barberiamyc1/60-minute-meeting"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DORA -->
+    <section class="barbero">
+      <h2>💈 Dora</h2>
+
+      <div class="servicio">
+        <h3>✂️ Corte</h3>
+        <div class="calendario">
+          <div class="tidycal-embed"
+               data-path="barberiamycdora/30-minute-meeting"></div>
+        </div>
+      </div>
+
+      <div class="servicio">
+        <h3>🪒 Barba y corte</h3>
+        <div class="calendario">
+          <div class="tidycal-embed"
+               data-path="barberiamycdora/60-minute-meeting"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LUIS -->
+    <section class="barbero">
+      <h2>💈 Luis</h2>
+
+      <div class="servicio">
+        <h3>✂️ Corte</h3>
+        <div class="calendario">
+          <div class="tidycal-embed"
+               data-path="barberiamyc2/30-minute-meeting"></div>
+        </div>
+      </div>
+
+      <div class="servicio">
+        <h3>🪒 Barba y corte</h3>
+        <div class="calendario">
+          <div class="tidycal-embed"
+               data-path="barberiamyc2/60-minute-meeting"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://asset-tidycal.b-cdn.net/js/embed.js" async></script>
+
+</body>
+</html>
